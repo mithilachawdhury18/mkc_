@@ -1,0 +1,307 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 16 Sep 2025 10:50:49 at https://mkc.edu.bd/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://mkc.edu.bd/ -O1 "C:\mkc" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+10:54:35	Error: 	"Not Found" (404) at link https://mkc.edu.bd/cdn-cgi/l/email-protection (from https://mkc.edu.bd/)
+10:54:35	Error: 	"Error when decompressing" (-1) at link https://mkc.edu.bd/notices/২০২২-২০২৩-শিক্ষাবর্ষে-মা/ (from https://mkc.edu.bd/)
+10:54:43	Error: 	"Not Found" (404) at link https://mkc.edu.bd/wp-content/uploads/2025/07/R2.pdf (from https://mkc.edu.bd/)
+10:54:44	Error: 	"Not Found" (404) at link https://mkc.edu.bd/wp-content/uploads/2025/05/20250521130411.pdf (from https://mkc.edu.bd/)
+10:54:45	Warning: 	Moved Permanently for https://mkc.edu.bd//chairmans-message/
+10:54:45	Warning: 	Redirected link is identical because of 'URL Hack' option: https://mkc.edu.bd//chairmans-message/ and https://mkc.edu.bd/chairmans-message/
+10:54:45	Warning: 	File has moved from https://mkc.edu.bd//chairmans-message/ to https://mkc.edu.bd/chairmans-message/
+10:54:53	Error: 	"Not Found" (404) at link https://mkc.edu.bd/wp-content/themes/rgwc/js/jquery.prettyPhoto.js (from https://mkc.edu.bd/)
+10:54:53	Error: 	"Not Found" (404) at link https://mkc.edu.bd/wp-content/themes/rgwc/js/jquery.isotope.min.js (from https://mkc.edu.bd/)
+10:54:54	Error: 	"<none>" (520) at link https://mkc.edu.bd/wp-content/themes/rgwc/assets/img/prettyCheckable-gray.png (from https://mkc.edu.bd/wp-content/themes/rgwc/assets/css/bootstrap.css)
+10:55:13	Error: 	"<none>" (520) at link https://mkc.edu.bd/wp-content/themes/rgwc/rs-plugin/assets/shadow1.png (from https://mkc.edu.bd/wp-content/themes/rgwc/rs-plugin/css/settings.css)
+10:55:13	Error: 	"<none>" (520) at link https://mkc.edu.bd/wp-content/themes/rgwc/rs-plugin/assets/arrow_left2.png (from https://mkc.edu.bd/wp-content/themes/rgwc/rs-plugin/css/settings.css)
+10:55:13	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=59
+10:55:13	Warning: 	File has moved from https://mkc.edu.bd/?p=59 to https://mkc.edu.bd/about/
+10:55:13	Error: 	"Not Found" (404) at link https://mkc.edu.bd/images/legacy.png (from https://mkc.edu.bd/about/)
+10:55:13	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=45
+10:55:13	Warning: 	File has moved from https://mkc.edu.bd/?p=45 to https://mkc.edu.bd/administration/
+10:55:13	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=168
+10:55:13	Warning: 	File has moved from https://mkc.edu.bd/?p=168 to https://mkc.edu.bd/principals-message/
+10:55:13	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=172
+10:55:13	Warning: 	File has moved from https://mkc.edu.bd/?p=172 to https://mkc.edu.bd/vice-principals-message/
+10:55:13	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=65
+10:55:13	Warning: 	File has moved from https://mkc.edu.bd/?p=65 to https://mkc.edu.bd/administration/academic-council/
+10:55:13	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7331
+10:55:13	Warning: 	File has moved from https://mkc.edu.bd/?p=7331 to https://mkc.edu.bd/faculty/professional-bba/
+10:55:15	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7337
+10:55:15	Warning: 	File has moved from https://mkc.edu.bd/?p=7337 to https://mkc.edu.bd/faculty/professional-cse/
+10:55:22	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7343
+10:55:22	Warning: 	File has moved from https://mkc.edu.bd/?p=7343 to https://mkc.edu.bd/faculty/professional-tourism-and-hospitality-management/
+10:55:29	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7352
+10:55:29	Warning: 	File has moved from https://mkc.edu.bd/?p=7352 to https://mkc.edu.bd/faculty/accounting/
+10:55:35	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=93
+10:55:35	Warning: 	File has moved from https://mkc.edu.bd/?p=93 to https://mkc.edu.bd/faculty/bangla-department/
+10:55:35	Error: 	"Error when decompressing" (-1) at link https://mkc.edu.bd/notices/সম্মানিত-সহকর্মীদের-কলেজ/ (from https://mkc.edu.bd/faculty/bangla-department/)
+10:55:47	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=118
+10:55:47	Warning: 	File has moved from https://mkc.edu.bd/?p=118 to https://mkc.edu.bd/faculty/botany-department/
+10:55:51	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=116
+10:55:51	Warning: 	File has moved from https://mkc.edu.bd/?p=116 to https://mkc.edu.bd/faculty/chemistry-department/
+10:55:57	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=108
+10:55:57	Warning: 	File has moved from https://mkc.edu.bd/?p=108 to https://mkc.edu.bd/faculty/economics-department/
+10:56:00	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=95
+10:56:00	Warning: 	File has moved from https://mkc.edu.bd/?p=95 to https://mkc.edu.bd/faculty/english-department/
+10:56:09	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7361
+10:56:09	Warning: 	File has moved from https://mkc.edu.bd/?p=7361 to https://mkc.edu.bd/faculty/finance-and-banking/
+10:56:13	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=110
+10:56:13	Warning: 	File has moved from https://mkc.edu.bd/?p=110 to https://mkc.edu.bd/faculty/geography-environment-department/
+10:56:18	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=103
+10:56:18	Warning: 	File has moved from https://mkc.edu.bd/?p=103 to https://mkc.edu.bd/faculty/home-economics-department/
+10:56:21	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=99
+10:56:21	Warning: 	File has moved from https://mkc.edu.bd/?p=99 to https://mkc.edu.bd/faculty/islamic-history-culture/
+10:56:21	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=124
+10:56:21	Warning: 	File has moved from https://mkc.edu.bd/?p=124 to https://mkc.edu.bd/faculty/ict-department/
+10:56:25	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=201
+10:56:25	Warning: 	File has moved from https://mkc.edu.bd/?p=201 to https://mkc.edu.bd/faculty/management/
+10:56:31	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=122
+10:56:31	Warning: 	File has moved from https://mkc.edu.bd/?p=122 to https://mkc.edu.bd/faculty/statistics-department/
+10:56:40	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=112
+10:56:40	Warning: 	File has moved from https://mkc.edu.bd/?p=112 to https://mkc.edu.bd/faculty/mathematics-department/
+10:56:40	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=101
+10:56:40	Warning: 	File has moved from https://mkc.edu.bd/?p=101 to https://mkc.edu.bd/faculty/philosophy-department/
+10:56:44	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=114
+10:56:44	Warning: 	File has moved from https://mkc.edu.bd/?p=114 to https://mkc.edu.bd/faculty/physics-department/
+10:56:50	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=106
+10:56:50	Warning: 	File has moved from https://mkc.edu.bd/?p=106 to https://mkc.edu.bd/faculty/political-science-department/
+10:56:55	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7398
+10:56:55	Warning: 	File has moved from https://mkc.edu.bd/?p=7398 to https://mkc.edu.bd/faculty/psychology/
+10:57:01	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7402
+10:57:01	Warning: 	File has moved from https://mkc.edu.bd/?p=7402 to https://mkc.edu.bd/faculty/social-work/
+10:57:05	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=120
+10:57:05	Warning: 	File has moved from https://mkc.edu.bd/?p=120 to https://mkc.edu.bd/faculty/zoology-department/
+10:57:10	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=251
+10:57:10	Warning: 	File has moved from https://mkc.edu.bd/?p=251 to https://mkc.edu.bd/admission/
+10:57:10	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7061
+10:57:10	Warning: 	File has moved from https://mkc.edu.bd/?p=7061 to https://mkc.edu.bd/photo-gallery/
+10:57:10	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=234
+10:57:10	Warning: 	File has moved from https://mkc.edu.bd/?p=234 to https://mkc.edu.bd/contact/
+10:57:13	Error: 	"Not Found" (404) at link https://mkc.edu.bd/wp-content/plugins/wpforms/pro/assets/js/vendor/jquery.intl-tel-input.min.js?ver=16.0.8 (from https://mkc.edu.bd/contact/)
+10:57:13	Error: 	"Not Found" (404) at link https://mkc.edu.bd/wp-content/plugins/wpforms/assets/js/jquery.validate.min.js?ver=1.19.0 (from https://mkc.edu.bd/contact/)
+10:57:16	Error: 	"<none>" (520) at link https://mkc.edu.bd/wp-includes/js/wp-util.min.js?ver=6.8.2 (from https://mkc.edu.bd//wp-login.php)
+10:57:16	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7081
+10:57:16	Warning: 	File has moved from https://mkc.edu.bd/?p=7081 to https://mkc.edu.bd/notices/7081/
+10:57:16	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7091
+10:57:16	Warning: 	File has moved from https://mkc.edu.bd/?p=7091 to https://mkc.edu.bd/notices/hsc-1st-year-final-exam-routine/
+10:57:16	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7096
+10:57:16	Warning: 	File has moved from https://mkc.edu.bd/?p=7096 to https://mkc.edu.bd/notices/hons-1st-year-admission-exam-notice/
+10:57:16	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7099
+10:57:16	Warning: 	File has moved from https://mkc.edu.bd/?p=7099 to https://mkc.edu.bd/notices/seat-plan-hons-1st-year-admission-test/
+10:57:19	Error: 	"Error when decompressing" (-1) at link https://mkc.edu.bd/notices/২০২৪-২০২৫-শিক্ষাবর্ষে-প্/ (from https://mkc.edu.bd/notice_categories/noticess/)
+10:57:19	Error: 	"Error when decompressing" (-1) at link https://mkc.edu.bd/notices/কলেজের-কর্মকর্তা-ও-কর্মচ/ (from https://mkc.edu.bd/notice_categories/noticess/)
+10:57:19	Error: 	"Error when decompressing" (-1) at link https://mkc.edu.bd/notices/পবিত্র-রমজান-স্বাধীনতা-ও/ (from https://mkc.edu.bd/notice_categories/noticess/)
+10:57:19	Error: 	"Error when decompressing" (-1) at link https://mkc.edu.bd/notices/২০২১-২০২২-শিক্ষাবর্ষে-ডি/ (from https://mkc.edu.bd/notice_categories/noticess/)
+10:57:19	Error: 	"Not Found" (404) at link https://mkc.edu.bd/wp-content/themes/rgwc/images/plus.html (from https://mkc.edu.bd/wp-content/themes/rgwc/css/simister.css)
+10:57:19	Error: 	"<none>" (520) at link https://mkc.edu.bd/wp-content/themes/rgwc/images/prettyPhoto/default/default_thumb.png (from https://mkc.edu.bd/wp-content/themes/rgwc/css/prettyPhoto.css)
+10:57:19	Error: 	"<none>" (520) at link https://mkc.edu.bd/wp-content/themes/rgwc/images/prettyPhoto/facebook/loader.gif (from https://mkc.edu.bd/wp-content/themes/rgwc/css/prettyPhoto.css)
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7124
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7124 to https://mkc.edu.bd/team/md-abdur-razzaque/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7125
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7125 to https://mkc.edu.bd/team/md-ashraful-islam/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7127
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7127 to https://mkc.edu.bd/team/ananna-roshid-orchi/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7129
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7129 to https://mkc.edu.bd/team/afroza-sultana/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7131
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7131 to https://mkc.edu.bd/team/ide-afroze-nayeema/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7133
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7133 to https://mkc.edu.bd/team/moriom-khan/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7135
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7135 to https://mkc.edu.bd/team/md-abul-hossain/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7138
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7138 to https://mkc.edu.bd/team/dr-muhammad-syeduzzaman/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7140
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7140 to https://mkc.edu.bd/team/ayesha-siddique/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7143
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7143 to https://mkc.edu.bd/team/shuvro-deb-biswas-shuvo/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7145
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7145 to https://mkc.edu.bd/team/sumaiya-miskat-jahan/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7147
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7147 to https://mkc.edu.bd/team/abu-naser-md-zeaul-karim/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7149
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7149 to https://mkc.edu.bd/team/md-anwar-hossain/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7151
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7151 to https://mkc.edu.bd/team/md-abdullah-al-mamun/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7153
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7153 to https://mkc.edu.bd/team/muhammad-kamruzzaman/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7155
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7155 to https://mkc.edu.bd/team/mohammad-sharaf-uddin/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7157
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7157 to https://mkc.edu.bd/team/tahmina-hossain/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7159
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7159 to https://mkc.edu.bd/team/nasreen-zahan/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7161
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7161 to https://mkc.edu.bd/team/mohammad-shamsul-alam/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7163
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7163 to https://mkc.edu.bd/team/md-habibur-rahman-majumdar/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7165
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7165 to https://mkc.edu.bd/team/md-nazrul-islam/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7167
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7167 to https://mkc.edu.bd/team/shawon-ahmed-kabir/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7169
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7169 to https://mkc.edu.bd/team/rishita-rani-das-chaiti/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7171
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7171 to https://mkc.edu.bd/team/asha-akther/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7173
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7173 to https://mkc.edu.bd/team/nusrat-jahan-papte/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7175
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7175 to https://mkc.edu.bd/team/mantasa-mustory/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7177
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7177 to https://mkc.edu.bd/team/md-ariful-islam-shakil/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7179
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7179 to https://mkc.edu.bd/team/sabequne-khaleque/
+10:57:19	Error: 	"<none>" (520) at link https://mkc.edu.bd/notice_categories/botany/feed/ (from https://mkc.edu.bd/notice_categories/botany/)
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7181
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7181 to https://mkc.edu.bd/team/md-mizanur-rahman/
+10:57:19	Error: 	"<none>" (520) at link https://mkc.edu.bd/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmkc.edu.bd%2Fteam%2Fmd-mizanur-rahman%2F (from https://mkc.edu.bd/team/md-mizanur-rahman/)
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7183
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7183 to https://mkc.edu.bd/team/dr-jesmin-akhter-jolly/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7185
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7185 to https://mkc.edu.bd/team/dr-tania-sultana/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7187
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7187 to https://mkc.edu.bd/team/zubaidul-islam/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7189
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7189 to https://mkc.edu.bd/team/dr-s-m-abdur-rob/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7191
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7191 to https://mkc.edu.bd/team/dr-mohammad-golam-robbani/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7194
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7194 to https://mkc.edu.bd/team/kowsaruzzaman/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7196
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7196 to https://mkc.edu.bd/team/rumana-parvin/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7198
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7198 to https://mkc.edu.bd/team/mahbuba-akter/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7199
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7199 to https://mkc.edu.bd/team/md-golam-mostofa/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7200
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7200 to https://mkc.edu.bd/team/s-m-z-imran-hasan/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7201
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7201 to https://mkc.edu.bd/team/md-farhad-hossain/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7202
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7202 to https://mkc.edu.bd/team/golam-muhommad-sufi/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7203
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7203 to https://mkc.edu.bd/team/md-mahfuzur-rahman/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7204
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7204 to https://mkc.edu.bd/team/md-abdur-rob-prodhan/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7205
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7205 to https://mkc.edu.bd/team/md-ashequr-rahman/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7208
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7208 to https://mkc.edu.bd/team/tahmina-zainab-preeti/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7211
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7211 to https://mkc.edu.bd/team/fatima-tuz-zohora-antora/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7213
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7213 to https://mkc.edu.bd/team/tamzida-khatun/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7215
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7215 to https://mkc.edu.bd/team/md-jahirul-islam/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7217
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7217 to https://mkc.edu.bd/team/nazma-akter/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7219
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7219 to https://mkc.edu.bd/team/mukta-akter/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7221
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7221 to https://mkc.edu.bd/team/hasina-dil-afroz/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7223
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7223 to https://mkc.edu.bd/team/aslima-akter/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7225
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7225 to https://mkc.edu.bd/team/md-shahreare-jahan/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7227
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7227 to https://mkc.edu.bd/team/fariazzaman/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7229
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7229 to https://mkc.edu.bd/team/sazia-laizu/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7231
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7231 to https://mkc.edu.bd/team/nilufar-akther/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7234
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7234 to https://mkc.edu.bd/team/maesha-fahmida/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7240
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7240 to https://mkc.edu.bd/team/nurun-nahar/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7242
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7242 to https://mkc.edu.bd/team/sajeda-sultana/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7244
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7244 to https://mkc.edu.bd/team/7244/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7246
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7246 to https://mkc.edu.bd/team/dr-muhammad-syeduzzaman-2/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7247
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7247 to https://mkc.edu.bd/team/tamzida-khatun-2/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7249
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7249 to https://mkc.edu.bd/team/rebeka-sultana/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7252
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7252 to https://mkc.edu.bd/team/farzana-akter/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7255
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7255 to https://mkc.edu.bd/team/iqbal-hossain/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7257
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7257 to https://mkc.edu.bd/team/prof-sabina-laizu-nita/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7260
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7260 to https://mkc.edu.bd/team/krishna-dulal-ghosh/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7262
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7262 to https://mkc.edu.bd/team/s-m-rokibuzzaman/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7264
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7264 to https://mkc.edu.bd/team/hosne-ara/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7266
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7266 to https://mkc.edu.bd/team/tasmia-islam/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7268
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7268 to https://mkc.edu.bd/team/k-m-fakhruddin/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7270
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7270 to https://mkc.edu.bd/team/nabila-nusrat/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7272
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7272 to https://mkc.edu.bd/team/brishty-akter-jui/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7283
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7283 to https://mkc.edu.bd/team/prof-marjina-begum/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7285
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7285 to https://mkc.edu.bd/team/neamol-jannat/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7287
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7287 to https://mkc.edu.bd/team/soniya-mannan/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7289
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7289 to https://mkc.edu.bd/team/nur-mohammod/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7291
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7291 to https://mkc.edu.bd/team/dr-masud-rana/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7293
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7293 to https://mkc.edu.bd/team/tajnaher-akter/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7295
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7295 to https://mkc.edu.bd/team/kaniz-sayma/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7297
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7297 to https://mkc.edu.bd/team/kanij-fatima-mim/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7299
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7299 to https://mkc.edu.bd/team/nishat-jahan-konok/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7302
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7302 to https://mkc.edu.bd/team/sharmin-afroz/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7304
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7304 to https://mkc.edu.bd/team/sharmin-sultana/
+10:57:19	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7306
+10:57:19	Warning: 	File has moved from https://mkc.edu.bd/?p=7306 to https://mkc.edu.bd/team/sharmin-akter/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7308
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7308 to https://mkc.edu.bd/team/nasima-khatun/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7310
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7310 to https://mkc.edu.bd/team/md-alam-meah/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7312
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7312 to https://mkc.edu.bd/team/smrity-sarker/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7314
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7314 to https://mkc.edu.bd/team/khairunnaher/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7316
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7316 to https://mkc.edu.bd/team/papia-mahbuba/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7318
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7318 to https://mkc.edu.bd/team/kamrunnaher-bela/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7320
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7320 to https://mkc.edu.bd/team/md-abdur-razzaque-2/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7321
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7321 to https://mkc.edu.bd/team/md-rezaul-islam/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7322
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7322 to https://mkc.edu.bd/team/md-farukuzzamam/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7323
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7323 to https://mkc.edu.bd/team/mohammad-azim/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7325
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7325 to https://mkc.edu.bd/team/dr-nilufar-yasmin/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7327
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7327 to https://mkc.edu.bd/team/nasima-kabir/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7329
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7329 to https://mkc.edu.bd/team/fatema-tuz-zohora/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7531
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7531 to https://mkc.edu.bd/team/bishanath-gope/
+10:57:20	Warning: 	Moved Permanently for https://mkc.edu.bd/?p=7102
+10:57:20	Warning: 	File has moved from https://mkc.edu.bd/?p=7102 to https://mkc.edu.bd/notices/hons-1st-year-admission-exam-date-notice/
+
+HTTrack Website Copier/3.49-2 mirror complete in 6 minutes 31 seconds : 976 links scanned, 816 files written (30908813 bytes overall) [22250026 bytes received at 56905 bytes/sec], 14270407 bytes transferred using HTTP compression in 636 files, ratio 30%, 46.6 requests per connection
+(23 errors, 273 warnings, 0 messages)
